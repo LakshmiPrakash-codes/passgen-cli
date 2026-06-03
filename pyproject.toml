@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "passgen-cli"
+version = "1.0.0"
+description = "A cryptographically secure CLI password generator"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["password", "generator", "security", "cli"]
+dependencies = []
+
+[project.scripts]
+passgen = "passgen.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
